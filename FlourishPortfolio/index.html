@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlorStack | Okafor Flourish — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="./img/image (9).jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">Flor<span>Stack</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skill">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark background">
+          <span class="theme-icon">&#9789;</span>
+        </button>
+        <a href="#contact" class="nav-cta">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section class="hero" id="home">
+      <canvas id="cursor-canvas"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-text" data-reveal>
+          <span class="hero-tag">Frontend Developer & UI/UX Designer</span>
+          <h1 class="hero-title">
+            Crafting Digital<br>
+            <span class="hero-accent">Experiences</span><br>
+            That Matter.
+          </h1>
+          <p class="hero-sub">
+            I'm <strong>Flourish</strong> — a frontend developer based in Nigeria who turns
+            creative ideas into fast, beautiful, and accessible web experiences.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn-primary">Let's Work Together →</a>
+            <a href="#projects" class="btn-ghost">View My Work</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hs"><span>2+</span>Years Exp.</div>
+            <div class="hs-divider"></div>
+            <div class="hs"><span>30+</span>Projects</div>
+            <div class="hs-divider"></div>
+            <div class="hs"><span>15+</span>Clients</div>
+          </div>
+        </div>
+
+        <div class="hero-img-col" data-reveal-delay>
+          <div class="hero-img-ring">
+            <img src="./img/image (9).jpg" alt="Okafor Flourish">
+          </div>
+          <div class="hero-badge top">&#9889; Available for hire</div>
+          <div class="hero-badge bottom">&#127760; Remote / On-site</div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <span></span>
+        <p>Scroll down</p>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section class="about-section" id="about">
+      <div class="section-inner">
+        <div class="about-image-col" data-reveal>
+          <div class="about-img-frame">
+            <img src="./img/image (7).jpg" alt="Okafor Onyedikachukwu Flourish">
+          </div>
+          <div class="about-badges">
+            <div class="badge">&#10003; Available for hire</div>
+            <div class="badge">&#127758; Remote / On-site</div>
+          </div>
+        </div>
+
+        <div class="about-text" data-reveal>
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Hi, I'm <span class="text-accent">Flourish</span></h2>
+          <h3 class="about-role">Frontend Developer & UI/UX Designer</h3>
+          <p class="about-bio">
+            I'm Okafor Onyedikachukwu Flourish — a passionate frontend developer based in Nigeria
+            who specialises in turning creative ideas into fast, beautiful, and accessible web
+            experiences. I believe great design and clean code are two sides of the same coin.
+          </p>
+          <p class="about-bio">
+            With a strong eye for detail, I bridge the gap between design and development —
+            from wireframes in Figma to shipping production-ready React applications.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">30+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+          <div class="about-actions">
+            <a href="#contact" class="btn-primary">Get In Touch</a>
+            <a href="#" class="btn-outline" download>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section class="skills-section" id="skill">
+      <div class="section-inner">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">What I Do</span>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-sub">Technologies and tools I work with</p>
+        </div>
+
+        <div class="cards" data-reveal>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/html.jfif" alt="HTML5"></div>
+            <h3>HTML5</h3>
+            <p>Semantic, accessible markup that forms the solid backbone of every project.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+            <span class="skill-level">95%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/css.jfif" alt="CSS3"></div>
+            <h3>CSS3</h3>
+            <p>Responsive layouts, animations, and polished UI using modern CSS techniques.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            <span class="skill-level">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/js.png" alt="JavaScript"></div>
+            <h3>JavaScript</h3>
+            <p>Dynamic, interactive experiences built with clean ES6+ vanilla JS.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+            <span class="skill-level">85%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/react.png" alt="React"></div>
+            <h3>React</h3>
+            <p>Component-driven UIs with hooks, state management, and reusable architecture.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+            <span class="skill-level">80%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/react.png" alt="React"></div>
+            <h3>Typescript</h3>
+            <p>Component-driven UIs with hooks, state management, and reusable architecture.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+            <span class="skill-level">72%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/figma.png" alt="Figma"></div>
+            <h3>Figma</h3>
+            <p>Wireframes, prototypes, and pixel-perfect UI designs for web and mobile.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+            <span class="skill-level">88%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/git.png" alt="Git"></div>
+            <h3>Git & GitHub</h3>
+            <p>Version control, collaboration, and CI/CD pipelines for seamless delivery.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+            <span class="skill-level">82%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/tailwind.png" alt="Tailwind"></div>
+            <h3>Tailwind CSS</h3>
+            <p>Utility-first styling for rapid, consistent UI development at scale.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:87%"></div></div>
+            <span class="skill-level">87%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon"><img src="./img/icon/node.png" alt="Node.js"></div>
+            <h3>Node.js</h3>
+            <p>Server-side JavaScript for building APIs and full-stack applications.</p>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+            <span class="skill-level">70%</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section class="projects-section" id="projects">
+      <div class="section-inner">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-sub">A selection of things I've built</p>
+        </div>
+
+        <div class="filter-tabs" data-reveal>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <div class="projects-grid" data-reveal>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrap">
+              <img src="./img/my portfolio web.png" alt="Portfolio">
+              <div class="project-overlay">
+                <a href="https://my-portfolio-1-mu-two.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-name">Personal Portfolio</h3>
+              <p class="project-desc">A clean, animated portfolio showcasing my work, skills, and contact — fully responsive.</p>
+              <div class="project-footer">
+                <span class="project-status live">● Live</span>
+                <a href="https://my-portfolio-1-mu-two.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="fullstack">
+            <div class="project-img-wrap">
+              <img src="./img/bece prep pic.png" alt="BECE Prep">
+              <div class="project-overlay">
+                <a href="https://v0-learning-app-build-sepia.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+              </div>
+              <h3 class="project-name">BECE Prep App</h3>
+              <p class="project-desc">An interactive learning app for BECE students with quizzes, progress tracking, and study materials.</p>
+              <div class="project-footer">
+                <span class="project-status wip">● In Progress</span>
+                <a href="https://v0-learning-app-build-sepia.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="design">
+            <div class="project-img-wrap">
+              <img src="./img/E-product.jpeg" alt="E-products Sales">
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Figma</span><span class="tag">Mobile</span><span class="tag">UI/UX</span>
+              </div>
+              <h3 class="project-name">E-Products Sales</h3>
+              <p class="project-desc">A clean, conversion-focused e-commerce UI design with modern product cards and smooth checkout flow.</p>
+              <div class="project-footer">
+                <span class="project-status design">● Design</span>
+                <a href="#" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrap">
+              <img src="./img/my ecosmart web.png" alt="Ecosmart">
+              <div class="project-overlay">
+                <a href="https://ecosmart-website.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-name">Ecosmart Website</h3>
+              <p class="project-desc">A modern eco-brand landing page with animated sections, responsive layout, and a compelling call to action.</p>
+              <div class="project-footer">
+                <span class="project-status live">● Live</span>
+                <a href="https://ecosmart-website.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrap">
+              <img src="./img/my astronomy web.png" alt="Astrolex">
+              <div class="project-overlay">
+                <a href="https://astrolex.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Tailwind</span>
+              </div>
+              <h3 class="project-name">Astrolex Website</h3>
+              <p class="project-desc">A high-converting SaaS landing page with animated hero, feature grid, pricing table, and testimonials.</p>
+              <div class="project-footer">
+                <span class="project-status live">● Live</span>
+                <a href="https://astrolex.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrap">
+              <img src="./img/my tic tac toe game.png" alt="Tic Tac Toe Game">
+              <div class="project-overlay">
+                <a href="https://tic-tac-toe-navy-kappa.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-name">Tic Tac Toe Game</h3>
+              <p class="project-desc">A classic Tic Tac Toe game built with vanilla JavaScript, featuring clean UI and smooth win detection logic.</p>
+              <div class="project-footer">
+                <span class="project-status live">● Live</span>
+                <a href="https://tic-tac-toe-navy-kappa.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrap">
+              <img src="./img/mortgage.PNG" alt="Mortgage Repayment Calculator">
+              <div class="project-overlay">
+                <a href="https://frontend-mentor-mortgage-calculator-lac.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-name">Mortgage Calculator</h3>
+              <p class="project-desc">A Frontend Mentor challenge — an interactive mortgage repayment calculator with real-time input validation and results.</p>
+              <div class="project-footer">
+                <span class="project-status live">● Live</span>
+                <a href="https://frontend-mentor-mortgage-calculator-lac.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrap">
+              <img src="./img/my portfolio web.png" alt="Second Portfolio">
+              <div class="project-overlay">
+                <a href="https://my-portfolio-1-mu-two.vercel.app/" class="overlay-btn" target="_blank">Live Demo ↗</a>
+                <a href="https://github.com/Flourish1-bit" class="overlay-btn outline" target="_blank">GitHub</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-name">Second Portfolio</h3>
+              <p class="project-desc">An alternate take on my personal portfolio — clean, animated, and fully responsive across devices.</p>
+              <div class="project-footer">
+                <span class="project-status live">● Live</span>
+                <a href="https://my-portfolio-1-mu-two.vercel.app/" target="_blank" class="project-link">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section class="contact-section" id="contact">
+      <div class="section-inner">
+
+        <div class="contact-info" data-reveal>
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Work<br><span class="text-accent">Together</span></h2>
+          <p class="contact-subtitle">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:flourishokafor13@gmail.com" class="contact-value">flourishokafor13@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+2348000000000" class="contact-value">+234 8149424382</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🌍</div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Nigeria — Open to Remote</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/Flourish1-bit" target="_blank" class="social-btn">GH</a>
+            <a href="#" class="social-btn" target="_blank">in</a>
+            <a href="#" class="social-btn">X</a>
+            <a href="mailto:flourishokafor13@gmail.com" class="social-btn">✉</a>
+          </div>
+        </div>
+
+        <div class="contact-form-box" data-reveal>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="John" required>
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Doe" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project Inquiry">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button class="submit-btn" type="button" onclick="handleSubmit(this)">Send Message →</button>
+          <p class="form-note" id="form-msg"></p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Okafor Onyedikachukwu Flourish — Designed & Built by FlorStack</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
